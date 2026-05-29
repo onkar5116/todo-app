@@ -1,0 +1,21 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "CRUD To-Do application with Node.js and PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "start:local": "powershell -ExecutionPolicy Bypass -File scripts/run-local.ps1",
+    "start:watchdog": "powershell -ExecutionPolicy Bypass -File scripts/watchdog.ps1",
+    "install:autostart": "powershell -ExecutionPolicy Bypass -File scripts/install-autostart.ps1",
+    "uninstall:autostart": "powershell -ExecutionPolicy Bypass -File scripts/uninstall-autostart.ps1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
